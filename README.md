@@ -94,3 +94,7 @@ Only the result files of the two reported runs are committed. Everything else un
 | `verus-harness/runs/*__50task-vpi/results.jsonl` | Our results |
 
 The tasks are downloaded on the first run from [microsoft/verus-proof-synthesis](https://github.com/microsoft/verus-proof-synthesis), pinned to a commit.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The Verus-Bench tasks are downloaded from their own repository and keep its license.
