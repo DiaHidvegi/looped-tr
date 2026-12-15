@@ -1,0 +1,16 @@
+# secrets
+.openrouter_key
+.env
+
+# Python / uv
+__pycache__/
+.venv/
+
+# Verus-Bench tasks: downloaded on first run, pinned to a commit
+verus-harness/data/
+
+# Run outputs: keep only the results of the reported 50-task runs
+verus-harness/runs/*
+!verus-harness/runs/*__50task-vpi/
+verus-harness/runs/*__50task-vpi/*
+!verus-harness/runs/*__50task-vpi/results.jsonl

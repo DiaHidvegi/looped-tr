@@ -1,0 +1,10 @@
+[project]
+name = "verus-harness"
+version = "0.1.0"
+description = "Verus-Bench proof test for language models, run through OpenRouter"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
